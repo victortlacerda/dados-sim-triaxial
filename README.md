@@ -44,7 +44,7 @@ o su e o módulo secante são obtidos em um simulador de ponto de tensão em Pyt
 | `RESULTADOS.md` | tabelas da Fase 0 e da validação no PLAXIS |
 | `plaxis/` | scripts do SoilTest (2D), logs e resultados (`plaxis/resultados/`) |
 | `figuras/` | figuras do artigo |
-| `referencias/, docs/` | referências ABNT; manual anterior e regras COBRAMSEG |
+| `referencias/, docs/` | referências ABNT; manual técnico anterior |
 
 ## Relação com outros repositórios
 
@@ -54,11 +54,9 @@ o su e o módulo secante são obtidos em um simulador de ponto de tensão em Pyt
 
 ---
 
-# Rascunho do artigo — formato COBRAMSEG 2026
+# Rascunho do artigo
 
-> Regras em [`docs/COBRAMSEG2026.md`](docs/COBRAMSEG2026.md): **4 a 8 páginas**, template oficial, sem divulgação comercial, resumo + abstract, referências ABNT. Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
-
-**Tema do congresso sugerido:** Modelagem numérica / propriedades e comportamento de solos
+> Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
 
 **Título:** Ensaios triaxiais CD e CU em argila mole com cinco modelos constitutivos: o que muda entre Mohr-Coulomb, Hardening Soil, HS small, Soft Soil e Soft Soil Creep
 
@@ -68,7 +66,7 @@ o su e o módulo secante são obtidos em um simulador de ponto de tensão em Pyt
 
 ## RESUMO
 
-[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; conferir o limite de palavras no template (sugestão: até 200 palavras)]
+[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; sugestão: até 200 palavras]
 
 [Rascunho] A escolha do modelo constitutivo muda a resistência e a deformabilidade previstas para a mesma argila.
 Este trabalho compara cinco modelos do PLAXIS em ensaios triaxiais drenados e não drenados de uma argila mole
@@ -140,7 +138,7 @@ Parâmetros comuns: φ' = 25°, c' = 0, ψ = 0; λ* = 0,10; κ* = 0,025; μ* = 0
 
 [REFERÊNCIAS — ABNT NBR 6023, ordem alfabética; só o que for citado no texto. Lista de trabalho em [`referencias/REFERENCIAS.md`](referencias/REFERENCIAS.md)]
 
-## Orçamento de páginas (meta: 8 páginas no template)
+## Orçamento de páginas (estimativa)
 
 | parte | páginas | figuras/tabelas |
 |---|---|---|
