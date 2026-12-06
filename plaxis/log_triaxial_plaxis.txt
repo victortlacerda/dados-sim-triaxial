@@ -1,0 +1,28 @@
+2026-12-04T15:33:46 === conectado ao PLAXIS 2D Input
+2026-12-04T15:34:03 === conectado ao PLAXIS 2D Input
+2026-12-04T15:34:06 diag MC: ok
+2026-12-04T15:34:06 diag HS: FALHOU -> K0nc=0.5773817382593008: nenhuma opção funcionou -> PlxScriptingError: Unsuccessful command:
+Cannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:
+Cannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:
+Cannot set read-only property K0NC
+2026-12-04T15:34:06 diag HSsmall: FALHOU -> K0nc=0.5773817382593008: nenhuma opção funcionou -> PlxScriptingError: Unsuccessful command:
+Cannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:
+Cannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:
+Cannot set read-only property K0NC
+2026-12-04T15:34:06 diag SS: FALHOU -> K0nc=0.5773817382593008: nenhuma opção funcionou -> PlxScriptingError: Unsuccessful command:
+Cannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:
+Cannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:
+Cannot set read-only property K0NC
+2026-12-04T15:34:06 diag SSC: FALHOU -> K0nc=0.5773817382593008: nenhuma opção funcionou -> PlxScriptingError: Unsuccessful command:
+Cannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:
+Cannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:
+Cannot set read-only property K0NC
+2026-12-04T15:34:06 Diagnóstico com falha: veja resultados/diagnostico_materiais.json (nomes de propriedade).
+2026-12-04T15:34:06 MC_CD: iniciando (1/10)
+2026-12-04T15:34:43 MC_CD: ERRO na tentativa 1: Unsuccessful command:
+Invalid step or phase. Phase has not been previewed or calculated yet.
+2026-12-04T15:35:30 MC_CD: ERRO na tentativa 2: Unsuccessful command:
+Invalid step or phase. Phase has not been previewed or calculated yet.
+2026-12-04T15:35:30 MC_CU: iniciando (2/10)
+2026-12-04T15:36:05 MC_CU: ERRO na tentativa 1: Unsuccessful command:
+Invalid step or phase. Phase has not been previewed or calculated yet.

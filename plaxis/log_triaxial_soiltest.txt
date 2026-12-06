@@ -1,0 +1,108 @@
+00:01:47 Input não respondeu: abrindo o PLAXIS 2D com o servidor de scripts na porta 10000.
+00:01:47 >>> Clique em Continue no aviso de licença. Aguardando até 10 min...
+00:05:31 Input não respondeu: abrindo o PLAXIS 2D com o servidor de scripts na porta 10000.
+00:05:31 >>> Clique em Continue no aviso de licença. Aguardando até 10 min...
+00:06:26 === conectado ao Input (porta 10000)
+00:06:26 [OK ] TRX_MC.ERef = 2500.0
+00:06:26 [OK ] TRX_MC.nu = 0.3
+00:06:26 [OK ] TRX_MC.cRef = 0.0
+00:06:26 [OK ] TRX_MC.phi = 25.0
+00:06:26 [OK ] TRX_MC.psi = 0.0
+00:06:29 [OK ] g_i.soiltest(TRX_MC)
+00:06:29 SoilTest na porta 10001
+00:06:29 [OK ] validate
+00:06:30 [OK ] calculate Triaxial MC CD até 0.5 %
+00:06:30 [OK ] validate
+00:06:31 [OK ] calculate Triaxial MC CD até 20.0 %
+00:06:32 MC CD: ok, q(20 %) = 292.8 kPa, du = -0.0 kPa
+00:06:32 [OK ] validate
+00:06:33 [OK ] calculate Triaxial MC CU até 0.5 %
+00:06:33 [OK ] validate
+00:06:34 [OK ] calculate Triaxial MC CU até 20.0 %
+00:06:34 MC CU: ok, q(20 %) = 198.2 kPa, du = 64.6 kPa
+00:06:35 [OK ] TRX_HS.E50Ref = 1250.0
+00:06:35 [OK ] TRX_HS.EOedRef = 1000.0
+00:06:35 [OK ] TRX_HS.EURRef = 7200.0
+00:06:35 [OK ] TRX_HS.PowerM = 1.0
+00:06:35 [OK ] TRX_HS.nuUR = 0.2
+00:06:35 [OK ] TRX_HS.pRef = 100.0
+00:06:35 [OK ] TRX_HS.cRef = 0.0
+00:06:35 [OK ] TRX_HS.phi = 25.0
+00:06:35 [OK ] TRX_HS.psi = 0.0
+00:06:38 [OK ] g_i.soiltest(TRX_HS)
+00:06:38 SoilTest na porta 10001
+00:06:38 [OK ] validate
+00:06:39 [OK ] calculate Triaxial HS CD até 0.5 %
+00:06:40 [OK ] validate
+00:06:41 [OK ] calculate Triaxial HS CD até 20.0 %
+00:06:41 HS CD: ok, q(20 %) = 246.5 kPa, du = -0.0 kPa
+00:06:41 [OK ] validate
+00:06:42 [OK ] calculate Triaxial HS CU até 0.5 %
+00:06:43 [OK ] validate
+00:06:44 [OK ] calculate Triaxial HS CU até 20.0 %
+00:06:44 HS CU: ok, q(20 %) = 139.7 kPa, du = 94.1 kPa
+00:06:44 [OK ] TRX_HSsmall.E50Ref = 1250.0
+00:06:44 [OK ] TRX_HSsmall.EOedRef = 1000.0
+00:06:45 [OK ] TRX_HSsmall.EURRef = 7200.0
+00:06:45 [OK ] TRX_HSsmall.PowerM = 1.0
+00:06:45 [OK ] TRX_HSsmall.nuUR = 0.2
+00:06:45 [OK ] TRX_HSsmall.pRef = 100.0
+00:06:45 [OK ] TRX_HSsmall.cRef = 0.0
+00:06:45 [OK ] TRX_HSsmall.phi = 25.0
+00:06:45 [OK ] TRX_HSsmall.psi = 0.0
+00:06:45 [OK ] TRX_HSsmall.G0Ref = 12000.0
+00:06:45 [OK ] TRX_HSsmall.gamma07 = 0.00015
+00:06:48 [OK ] g_i.soiltest(TRX_HSsmall)
+00:06:48 SoilTest na porta 10001
+00:06:48 [OK ] validate
+00:06:49 [OK ] calculate Triaxial HSsmall CD até 0.5 %
+00:06:49 [OK ] validate
+00:06:51 [OK ] calculate Triaxial HSsmall CD até 20.0 %
+00:06:51 HSsmall CD: ok, q(20 %) = 245.8 kPa, du = -0.0 kPa
+00:06:51 [OK ] validate
+00:06:52 [OK ] calculate Triaxial HSsmall CU até 0.5 %
+00:06:52 [OK ] validate
+00:06:53 [OK ] calculate Triaxial HSsmall CU até 20.0 %
+00:06:54 HSsmall CU: ok, q(20 %) = 130.1 kPa, du = 101.9 kPa
+00:06:54 [OK ] TRX_SS.lambdaModified = 0.1
+00:06:54 [OK ] TRX_SS.kappaModified = 0.025
+00:06:54 [OK ] TRX_SS.nuUR = 0.15
+00:06:54 [OK ] TRX_SS.cRef = 0.0
+00:06:54 [OK ] TRX_SS.phi = 25.0
+00:06:54 [OK ] TRX_SS.psi = 0.0
+00:06:57 [OK ] g_i.soiltest(TRX_SS)
+00:06:57 SoilTest na porta 10001
+00:06:57 [OK ] validate
+00:06:58 [OK ] calculate Triaxial SS CD até 0.5 %
+00:06:58 [OK ] validate
+00:06:59 [OK ] calculate Triaxial SS CD até 20.0 %
+00:07:00 SS CD: ok, q(20 %) = 292.8 kPa, du = -0.0 kPa
+00:07:00 [OK ] validate
+00:07:01 [OK ] calculate Triaxial SS CU até 0.5 %
+00:07:01 [OK ] validate
+00:07:02 [OK ] calculate Triaxial SS CU até 20.0 %
+00:07:02 SS CU: ok, q(20 %) = 142.4 kPa, du = 102.7 kPa
+00:07:03 [OK ] TRX_SSC.lambdaModified = 0.1
+00:07:03 [OK ] TRX_SSC.kappaModified = 0.025
+00:07:03 [OK ] TRX_SSC.muModified = 0.004
+00:07:03 [OK ] TRX_SSC.nuUR = 0.15
+00:07:03 [OK ] TRX_SSC.cRef = 0.0
+00:07:03 [OK ] TRX_SSC.phi = 25.0
+00:07:03 [OK ] TRX_SSC.psi = 0.0
+00:07:06 [OK ] g_i.soiltest(TRX_SSC)
+00:07:06 SoilTest na porta 10001
+00:07:06 [OK ] Triaxial.Duration = 0.20833 dia
+00:07:06 [OK ] validate
+00:07:07 [OK ] calculate Triaxial SSC CD até 0.5 %
+00:07:08 [OK ] Triaxial.Duration = 8.33333 dia
+00:07:08 [OK ] validate
+00:07:09 [OK ] calculate Triaxial SSC CD até 20.0 %
+00:07:09 SSC CD: ok, q(20 %) = 292.8 kPa, du = -0.0 kPa
+00:07:09 [OK ] Triaxial.Duration = 0.02083 dia
+00:07:09 [OK ] validate
+00:07:12 [OK ] calculate Triaxial SSC CU até 0.5 %
+00:07:12 [OK ] Triaxial.Duration = 0.83333 dia
+00:07:12 [OK ] validate
+00:07:13 [OK ] calculate Triaxial SSC CU até 20.0 %
+00:07:13 SSC CU: ok, q(20 %) = 134.8 kPa, du = 107.9 kPa
+00:07:13 === fim: 5 modelos, erros: []

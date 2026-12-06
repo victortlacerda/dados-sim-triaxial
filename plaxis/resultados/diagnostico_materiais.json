@@ -1,0 +1,76 @@
+{
+ "MC": {
+  "ok": true,
+  "log": [
+   "Identification='diag_MC': opção 1",
+   "SoilModel MC: opção 1",
+   "DrainageType CU: opção 1",
+   "gamma = 0: opção 1",
+   "ERef=2500.0: opção 1",
+   "nu=0.3: opção 1",
+   "cRef=0.0: opção 1",
+   "phi=25.0: opção 1",
+   "psi=0.0: opção 1"
+  ],
+  "echo": "SoilMat named \"Diag_MC\"\r\n  General:\r\n    MaterialSet:\r\n      Identification: \"diag_MC\"\r\n      SoilModel: Mohr-Coulomb (2)\r\n      DrainageType: Undrained A (1)\r\n      Colour: 15262369\r\n      Comments: \"\"\r\n    UnitWeights:\r\n      gammaUnsat: 0 kN/m³\r\n      gammaSat: 0 kN/m³\r\n    VoidRatio:\r\n      eInit: 0.5 \r\n      nInit: 0.33333333333333331 \r\n  Mechanical:\r\n    Stiffness:\r\n      ERef: 2500 kN/m²\r\n      nu: 0.3 \r\n      Alternatives:\r\n        GRef: 961.53846153846157 kN/m²\r\n        EOed: 3365.384615384615 kN/m²\r\n      StiffnessDepthDependency:\r\n        EInc: 0 kN/m²/m\r\n        VerticalRef: 0 m\r\n      WaveVelocities:\r\n        Vs: 0 m/s\r\n        Vp: 0 m/s\r\n    Strength:\r\n      Shear:\r\n        cRef: 0 kN/m²\r\n        phi: 25 °\r\n        psi: 0 °\r\n        ShearStrengthDepthDependency:\r\n          cInc: 0 kN/m²/m\r\n          VerticalRef: 0 m\r\n      Tension:\r\n        TensionCutOff: True\r\n        TensileStrength: 0 kN/m²\r\n    ExcessPorePressureCalculation:\r\n      ExcessPorePressureDetermination: nu-undrained definition (0)\r\n      UndrainedNuDefinitionMethod: Direct (0)\r\n      nuUEquivalent: 0.495 \r\n      SkemptonB: 0.97826086956521715 \r\n      Kwn: 93749.999999999923 kN/m²\r\n  Groundwater:\r\n    Model:\r\n      GroundwaterClassificationType: Standard (0)\r\n      GroundwaterSoilClassStandard: Coarse (0)\r\n    Soil:\r\n      ClayFraction: 10 %\r\n      SiltFraction: 13 %\r\n      SandFraction: 77 %\r\n    FlowParameters:\r\n      Permeabilities:\r\n        GwUseDefaults: False\r\n        PermHorizontalPrimary: 0 m/day\r\n        PermVertical: 0 m/day\r\n        VoidRatioDependency: False\r\n        cK: 1000000000000000 \r\n      Porosity:\r\n        nInit: 0.33333333333333331 \r\n      UnsaturatedZone:\r\n        GwPsiUnsat: 10000 m\r\n  Thermal:\r\n    ThermalDiffusion:\r\n      ThCs: 0 kJ/t/K\r\n      ThLambdaS: 0 kW/m/K\r\n      rhoS: 2.6 t/m³\r\n    ThermalStrain:\r\n      ThermalExpansionType: Isotropic (1)\r\n      ThAlphaSV: 0 1/K\r\n    FreezingThawing:\r\n      PhaseChange: False\r\n    VapourDiffusion:\r\n      Dv: 0 m²/day\r\n      fTv: 0 \r\n  Interfaces:\r\n    InterfacesStiffness:\r\n      InterfaceStiffnessDetermination: Derived (0)\r\n    InterfacesStrength:\r\n      InterfaceStrengthDetermination: Rigid (0)\r\n      Rinter: 1 \r\n      GapClosure: True\r\n    InterfacesGroundwater:\r\n      CrossPermeability: Impermeable (0)\r\n      DrainageConductivity: 0 m³/day/m\r\n    InterfacesThermal:\r\n      Rthermal: 0 m²·K/kW\r\n  InitialProperties:\r\n    K0Settings:\r\n      K0Determination: Automatic (0)\r\n      K0Primary: 0.57738173825930048 \r\n      K0Secondary: 0.57738173825930048 "
+ },
+ "HS": {
+  "ok": false,
+  "erro": "K0nc=0.5773817382593008: nenhuma opção funcionou -> PlxScriptingError: Unsuccessful command:\nCannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:\nCannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:\nCannot set read-only property K0NC",
+  "log": [
+   "Identification='diag_HS': opção 1",
+   "SoilModel HS: opção 1",
+   "DrainageType CU: opção 1",
+   "gamma = 0: opção 1",
+   "E50ref=1250.0: opção 1",
+   "EoedRef=1000.0: opção 1",
+   "EurRef=7200.0: opção 1",
+   "powerm=1.0: opção 1",
+   "nu=0.2: opção 2",
+   "pRef=100.0: opção 1"
+  ]
+ },
+ "HSsmall": {
+  "ok": false,
+  "erro": "K0nc=0.5773817382593008: nenhuma opção funcionou -> PlxScriptingError: Unsuccessful command:\nCannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:\nCannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:\nCannot set read-only property K0NC",
+  "log": [
+   "Identification='diag_HSsmall': opção 1",
+   "SoilModel HSsmall: opção 1",
+   "DrainageType CU: opção 1",
+   "gamma = 0: opção 1",
+   "E50ref=1250.0: opção 1",
+   "EoedRef=1000.0: opção 1",
+   "EurRef=7200.0: opção 1",
+   "powerm=1.0: opção 1",
+   "nu=0.2: opção 2",
+   "pRef=100.0: opção 1"
+  ]
+ },
+ "SS": {
+  "ok": false,
+  "erro": "K0nc=0.5773817382593008: nenhuma opção funcionou -> PlxScriptingError: Unsuccessful command:\nCannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:\nCannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:\nCannot set read-only property K0NC",
+  "log": [
+   "Identification='diag_SS': opção 1",
+   "SoilModel SS: opção 1",
+   "DrainageType CU: opção 1",
+   "gamma = 0: opção 1",
+   "lambdaModified=0.1: opção 1",
+   "kappaModified=0.025: opção 1",
+   "nu=0.15: opção 2"
+  ]
+ },
+ "SSC": {
+  "ok": false,
+  "erro": "K0nc=0.5773817382593008: nenhuma opção funcionou -> PlxScriptingError: Unsuccessful command:\nCannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:\nCannot set read-only property K0NC | PlxScriptingError: Unsuccessful command:\nCannot set read-only property K0NC",
+  "log": [
+   "Identification='diag_SSC': opção 1",
+   "SoilModel SSC: opção 1",
+   "DrainageType CU: opção 1",
+   "gamma = 0: opção 1",
+   "lambdaModified=0.1: opção 1",
+   "kappaModified=0.025: opção 1",
+   "muModified=0.004: opção 1",
+   "nu=0.15: opção 2"
+  ]
+ }
+}

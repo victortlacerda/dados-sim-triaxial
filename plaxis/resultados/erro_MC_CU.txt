@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "C:\Users\User\artigos-dados\dados-sim-triaxial\plaxis\triaxial_plaxis.py", line 419, in main
+    info = rodar_caso(s_i, g_i, senha, caso)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\artigos-dados\dados-sim-triaxial\plaxis\triaxial_plaxis.py", line 351, in rodar_caso
+    linhas, porta = ler_resultados(g_i, s_i, senha, fases[-1], log)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\artigos-dados\dados-sim-triaxial\plaxis\triaxial_plaxis.py", line 318, in ler_resultados
+    X = lista(g_o.getresults(passos[0], RX, "node"))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\Seequent\PLAXIS Python Distribution V3\python\Lib\site-packages\plxscripting\plxproxy.py", line 387, in __call__
+    return self._server.call_plx_object_method(self._proxy_object, self._method_name, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\Seequent\PLAXIS Python Distribution V3\python\Lib\site-packages\plxscripting\server.py", line 768, in call_plx_object_method
+    return self.call_and_handle_command(method_call_cmd)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\Seequent\PLAXIS Python Distribution V3\python\Lib\site-packages\plxscripting\server.py", line 775, in call_and_handle_command
+    response = self.call_and_handle_commands(command)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\Seequent\PLAXIS Python Distribution V3\python\Lib\site-packages\plxscripting\server.py", line 784, in call_and_handle_commands
+    return [self.result_handler.handle_commands_response(r[JSON_FEEDBACK]) for r in response]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\Seequent\PLAXIS Python Distribution V3\python\Lib\site-packages\plxscripting\server.py", line 249, in handle_commands_response
+    raise PlxScriptingError("Unsuccessful command:\n" + commands_response[JSON_EXTRAINFO])
+plxscripting.plx_scripting_exceptions.PlxScriptingError: Unsuccessful command:
+Invalid step or phase. Phase has not been previewed or calculated yet.

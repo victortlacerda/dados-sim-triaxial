@@ -1,0 +1,11 @@
+{
+ "atualizado": "2026-12-04T15:35:30",
+ "estado": "rodando",
+ "caso": "MC_CU",
+ "i": 2,
+ "total": 10,
+ "feitos": [],
+ "erros": [
+  "MC_CD"
+ ]
+}
